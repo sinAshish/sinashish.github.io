@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "My academic CV  Last updated: September 2, 2025",
+          description: "My academic CV  Last updated: December 5, 2026  One-page résumé (PDF)",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
